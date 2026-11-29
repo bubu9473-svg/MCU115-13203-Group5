@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2F2F2">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="25dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="統計分析"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#555555"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="30dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="累計收入"
+            android:textSize="18sp"
+            android:textColor="#4A8C75"/>
+
+        <TextView
+            android:id="@+id/tvStatisticsIncome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="$ 0.00"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#4A8C75"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="累計支出"
+            android:textSize="18sp"
+            android:textColor="#B76B6B"/>
+
+        <TextView
+            android:id="@+id/tvStatisticsExpense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="$ 0.00"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#B76B6B"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="目前餘額"
+            android:textSize="18sp"
+            android:textColor="#555555"/>
+
+        <TextView
+            android:id="@+id/tvStatisticsBalance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="$ 0.00"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#555555"
+            android:layout_marginBottom="30dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="收入類別統計"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#4A8C75"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:id="@+id/tvIncomeCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="目前沒有收入紀錄"
+            android:textSize="18sp"
+            android:textColor="#555555"
+            android:padding="15dp"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="25dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="支出類別統計"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#B76B6B"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:id="@+id/tvExpenseCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="目前沒有支出紀錄"
+            android:textSize="18sp"
+            android:textColor="#555555"
+            android:padding="15dp"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="25dp"/>
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="返回首頁"/>
+
+    </LinearLayout>
+
+</ScrollView>
